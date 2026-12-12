@@ -175,6 +175,20 @@ const DOODLES = {
       r.circle(x + 105, y + 30, 22, { stroke: t.green }) + r.line(x + 116, y + 30, x + 135, y + 30, { stroke: t.green }) +
       r.line(x + 130, y + 30, x + 130, y + 40, { stroke: t.green });
   },
+  ring(r, t, x, y) {
+    return r.circle(x + 55, y + 62, 72, { stroke: t.yellow, strokeWidth: 5 }) +
+      r.circle(x + 55, y + 62, 54, { stroke: t.ink, strokeWidth: 1.4 }) +
+      r.poly([[x + 55, y + 2], [x + 73, y + 18], [x + 55, y + 36], [x + 37, y + 18]], { stroke: t.ink, fill: t.green, fillStyle: "hachure", hachureGap: 3 }) +
+      r.line(x + 108, y + 14, x + 122, y + 14, { stroke: t.yellow }) + r.line(x + 115, y + 7, x + 115, y + 21, { stroke: t.yellow });
+  },
+  ticket(r, t, x, y) {
+    let s = r.rect(x, y + 14, 120, 76, { stroke: t.ink });
+    s += r.line(x, y + 36, x + 120, y + 36, { stroke: t.ink, strokeWidth: 1.6 });
+    s += r.line(x + 28, y + 4, x + 28, y + 24, { stroke: t.red, strokeWidth: 3 }) + r.line(x + 92, y + 4, x + 92, y + 24, { stroke: t.red, strokeWidth: 3 });
+    for (let i = 0; i < 3; i++) s += r.circle(x + 28 + i * 32, y + 56, 14, { stroke: t.green, fill: t.green, fillStyle: "solid" }) +
+      r.arc(x + 28 + i * 32, y + 80, 24, 20, Math.PI, Math.PI * 2, false, { stroke: t.green });
+    return s;
+  },
   magnifier(r, t, x, y) {
     return r.circle(x - 8, y - 8, 40, { stroke: t.ink }) + r.line(x + 6, y + 6, x + 24, y + 24, { stroke: t.ink, strokeWidth: 4 });
   },
@@ -202,7 +216,7 @@ function header(t) {
   b += `<g class="hi">${text(NOTE, "hi there, I'm", 70, 92, 42, t.muted)}</g>`;
   b += `<g class="swipe" style="${at(62, 165)}">${swipe(t, 62, 165, nameW + 10, 34, 2)}</g>`;
   b += `<g class="name">${text(HAND, "Samuel Tesfachew", 66, 182, 100, t.ink)}</g>`;
-  b += `<g class="sub">${text(BODY, "full stack developer · UI/UX designer · WordPress builder", 70, 236, 30, t.ink)}`;
+  b += `<g class="sub">${text(BODY, "Full-Stack Developer – Product Designer (UI/UX Designer)", 70, 236, 30, t.ink)}`;
   b += text(BODY, "I design the screen first, then build it fast, responsive and ready for search.", 70, 276, 23, t.muted) + `</g>`;
   b += `<g class="draw">${r.curve([[70, 296], [300, 304], [560, 294], [780, 300]], { stroke: t.green, strokeWidth: 2 })}</g>`;
   // laptop with a blinking cursor and a sprout that sways in the breeze
@@ -226,7 +240,7 @@ function header(t) {
 .cursor{animation:blink 1.1s steps(1) infinite}
 .sprout{animation:sway 2.8s ease-in-out infinite alternate}
 .star{animation:twinkle 2.1s ease-in-out infinite}`;
-  return svg(W, H, "Samuel Tesfachew, full stack developer, UI/UX designer and WordPress builder in Addis Ababa", b, css);
+  return svg(W, H, "Samuel Tesfachew, Full-Stack Developer and Product Designer (UI/UX Designer) in Addis Ababa", b, css);
 }
 
 // Buttons can't react to a real mouse on GitHub, so a doodled cursor "hovers" each one in turn.
@@ -286,23 +300,34 @@ function card(t, p, seed) {
       r.rect(tx, 40, tw, 36, { stroke: t.green, strokeWidth: 1.6 }) + text(BODY, tag, tx + tw / 2, 65, 21, t.green, "middle") + `</g>`;
     tx -= 10;
   });
+  if (p.private) {
+    // a red "private repo" stamp with a little padlock, under the tags
+    const label = "private repo", lw = width(BODY, label, 21) + 52, sx = W - 34 - lw, sy = 90;
+    b += `<g class="stamp" style="${at(sx + lw / 2, sy + 18)}">` +
+      r.rect(sx, sy, lw, 36, { stroke: t.red, strokeWidth: 2, fill: t.red, fillStyle: "hachure", hachureGap: 9, fillWeight: 0.8 }) +
+      r.arc(sx + 20, sy + 15, 12, 14, Math.PI, Math.PI * 2, false, { stroke: t.red, strokeWidth: 1.8 }) +
+      r.rect(sx + 12, sy + 15, 16, 12, { stroke: t.red, fill: t.red, fillStyle: "solid", strokeWidth: 1.4 }) +
+      text(BODY, label, sx + 38, sy + 25, 21, t.red) + `</g>`;
+  }
   const ts = fitSize(HAND, p.title, 48, W - 80);
   b += text(HAND, p.title, 40, 196, ts, t.ink);
   wrap(BODY, p.desc, 23, W - 80).slice(0, 2).forEach((l, i) => (b += text(BODY, l, 40, 236 + i * 30, 23, t.muted)));
-  b += text(NOTE, "have a look", W - 80, 308, 28, t.red, "end");
+  b += text(NOTE, p.private ? "visit the live site" : "view the code", W - 80, 308, 28, t.red, "end");
   b += `<g class="go">${r.line(W - 72, 300, W - 38, 300, { stroke: t.red, strokeWidth: 2 }) + arrowHead(r, t, W - 38, 300, 0, t.red, 11)}</g>`;
   const css = `
 @keyframes wiggle{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-3deg)}93%{transform:rotate(3deg)}96%{transform:rotate(-1deg)}}
 .tag{animation:wiggle 4.5s ease-in-out infinite}
-.go{animation:nudge 1.4s ease-in-out infinite}`;
+.go{animation:nudge 1.4s ease-in-out infinite}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-14deg);opacity:0}60%{transform:scale(.92) rotate(-3deg);opacity:1}100%{transform:rotate(-3deg)}}
+.stamp{animation:stamp .55s cubic-bezier(.3,1.4,.5,1) .5s both}`;
   return svg(W, H, `${p.title}: ${p.desc}`, b, css);
 }
 
 function toolbox(t) {
   const W = 1200, H = 480;
   const groups = [
-    ["frontend", "green", ["React", "Next.js", "Angular", "TypeScript", "Tailwind", "Bootstrap"]],
-    ["backend", "red", ["Node.js", "Express", "PHP", "Python", "WordPress"]],
+    ["frontend", "green", ["React", "Next.js", "Angular", "TypeScript", "Tailwind", "Bootstrap", "GSAP", "Three.js"]],
+    ["backend", "red", ["Node.js", "NestJS", "Express", "PHP", "Python"]],
     ["data & AI", "yellow", ["Pandas", "NumPy", "scikit-learn", "PyTorch", "TensorFlow", "Jupyter"]],
     ["databases", "green", ["MongoDB", "MySQL", "PostgreSQL", "SQL Server"]],
     ["design & ship", "red", ["Figma", "Adobe XD", "Photoshop", "Docker", "AWS", "Solidity", "Git"]],
@@ -337,7 +362,7 @@ function toolbox(t) {
 .lid{animation:lid 4s ease-in-out 1.2s infinite}
 .spark{opacity:0;animation:spark 4s ease-out 1.2s infinite}
 @media (prefers-reduced-motion: reduce){.spark{display:none}}`;
-  return svg(W, H, "Frontend: React, Next.js, Angular, TypeScript, Tailwind, Bootstrap. Backend: Node.js, Express, PHP, Python, WordPress. Data and AI: Pandas, NumPy, scikit-learn, PyTorch, TensorFlow, Jupyter. Databases: MongoDB, MySQL, PostgreSQL, SQL Server. Design and ship: Figma, Adobe XD, Photoshop, Docker, AWS, Solidity, Git.", b, css);
+  return svg(W, H, "Frontend: React, Next.js, Angular, TypeScript, Tailwind, Bootstrap, GSAP, Three.js. Backend: Node.js, NestJS, Express, PHP, Python. Data and AI: Pandas, NumPy, scikit-learn, PyTorch, TensorFlow, Jupyter. Databases: MongoDB, MySQL, PostgreSQL, SQL Server. Design and ship: Figma, Adobe XD, Photoshop, Docker, AWS, Solidity, Git.", b, css);
 }
 
 function processArt(t) {
@@ -386,7 +411,8 @@ function footer(t) {
   b += `<g class="sw" style="${at(236, 92)}">${swipe(t, 236, 92, width(HAND, "say hello!", 70) + 10, 30, 7)}</g>`;
   b += `<g class="hello" style="${at(300, 100)}">${text(HAND, "say hello!", 240, 112, 70, t.ink)}</g>`;
   b += text(BODY, "open to freelance work and collaborations, from landing pages to full products.", 242, 152, 26, t.ink);
-  b += text(NOTE, "capechu.vercel.app", 242, 186, 30, t.red);
+  b += `<g class="mail">${text(NOTE, "sami.bachiti@gmail.com", 242, 188, 32, t.red)}</g>`;
+  b += `<g class="draw">${r.line(242, 196, 242 + width(NOTE, "sami.bachiti@gmail.com", 32), 197, { stroke: t.red, strokeWidth: 1.6 })}</g>`;
   // a paper plane looping across the top margin
   b += `<g class="plane">${r.poly([[0, 0], [34, 10], [0, 20], [8, 10]], { stroke: t.ink, fill: t.yellow, fillStyle: "solid", strokeWidth: 1.8, roughness: 0.8 })}</g>`;
   const css = `
@@ -399,7 +425,7 @@ function footer(t) {
 .hello{animation:wave 6s ease-in-out infinite}
 .plane{opacity:0;animation:fly 7s ease-in-out 1s infinite}
 @media (prefers-reduced-motion: reduce){.plane{display:none}}`;
-  return svg(W, H, "Say hello! Open to freelance work and collaborations at capechu.vercel.app", b, css);
+  return svg(W, H, "Say hello! Open to freelance work and collaborations. Email sami.bachiti@gmail.com", b, css);
 }
 
 // ---------- the live garden ----------
@@ -415,6 +441,8 @@ async function loadRepos() {
     const res = await fetch(`https://api.github.com/users/${USER}/repos?per_page=100&sort=pushed`, { headers, signal: AbortSignal.timeout(10000) });
     if (!res.ok) throw new Error(res.status);
     const data = await res.json();
+    const ures = await fetch(`https://api.github.com/users/${USER}`, { headers, signal: AbortSignal.timeout(10000) });
+    if (ures.ok) fs.writeFileSync(path.join(__dirname, "profile.json"), JSON.stringify({ public_repos: (await ures.json()).public_repos }) + "\n");
     fs.writeFileSync(path.join(__dirname, "repos.json"), JSON.stringify(
       data.filter((r) => !r.fork && !r.private && r.name.toLowerCase() !== USER.toLowerCase())
         .map(({ name, language, size, stargazers_count, pushed_at }) => ({ name, language, size, stargazers_count, pushed_at })), null, 1));
@@ -423,8 +451,11 @@ async function loadRepos() {
   }
   return JSON.parse(fs.readFileSync(path.join(__dirname, "repos.json"), "utf8"));
 }
+const publicCount = (repos) => {
+  try { return JSON.parse(fs.readFileSync(path.join(__dirname, "profile.json"), "utf8")).public_repos; } catch { return repos.length; }
+};
 
-function garden(t, repos, stamp) {
+function garden(t, repos, stamp, total) {
   const r = sketcher(131), W = 1200, H = 560, GROUND = 330;
   const list = [...repos].sort((a, b) => b.pushed_at.localeCompare(a.pushed_at)).slice(0, 24);
   const step = (W - 80) / list.length;
@@ -436,7 +467,7 @@ function garden(t, repos, stamp) {
   }
   b += `</g>`;
   b += text(NOTE, `last watered ${stamp}`, 1040, 66, 28, t.muted, "end");
-  b += text(NOTE, `${repos.length} public repos, newest on the left`, 40, 50, 28, t.muted);
+  b += text(NOTE, `${total} public repos · the ${list.length} freshest drawn, newest on the left`, 40, 50, 28, t.muted);
   list.forEach((repo, i) => {
     const x = 40 + step * (i + 0.5);
     const h = 70 + 46 * Math.log10((repo.size || 1) + 1);
@@ -492,11 +523,10 @@ function garden(t, repos, stamp) {
 
 // ---------- content ----------
 const PROJECTS = [
+  { key: "aurea", doodle: "ring", private: true, title: "Aurea Gold", desc: "A cinematic, scroll-driven experience for a luxury gold jewelry brand.", tags: ["Next.js", "GSAP"] },
+  { key: "abyssinia", doodle: "ticket", private: true, title: "Abyssinia Events", desc: "Event staffing platform: ushers, assignments, attendance and payroll.", tags: ["Next.js", "NestJS"] },
+  { key: "yencomad", doodle: "building", private: true, title: "Yencomad Construction", desc: "Company website, admin dashboard and API for a construction firm.", tags: ["Next.js", "NestJS"] },
   { key: "web3", doodle: "chain", title: "Web3 Crowdfunding", desc: "Crowdfunding where pledges and payouts live on-chain.", tags: ["Solidity", "Web3"] },
-  { key: "lms", doodle: "dashboard", title: "LMS Dashboard", desc: "Admin dashboard for a learning platform, built in Next.js.", tags: ["Next.js", "Tailwind"] },
-  { key: "yencomad", doodle: "building", title: "Yencomad Construction", desc: "Company website for a construction firm, fast and SEO-ready.", tags: ["Web", "SEO"] },
-  { key: "zindi", doodle: "scatter", title: "Financial Inclusion ML", desc: "Zindi challenge: predicting who has a bank account.", tags: ["Python", "ML"] },
-  { key: "sales", doodle: "cart", title: "Superstore Sales", desc: "Sales analysis with charts that point at what to fix.", tags: ["Pandas", "Data"] },
   { key: "rsa", doodle: "lock", title: "RSA Encryption", desc: "RSA key generation, encryption and decryption from scratch.", tags: ["Python", "Crypto"] },
 ];
 
@@ -518,7 +548,7 @@ const PROJECTS = [
     save("toolbox", mode, toolbox(t));
     save("process", mode, processArt(t));
     save("footer", mode, footer(t));
-    save("garden", mode, garden(t, repos, stamp));
+    save("garden", mode, garden(t, repos, stamp, publicCount(repos)));
   }
   console.log("drew", fs.readdirSync(OUT).length, "files");
 })();
