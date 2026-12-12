@@ -1,162 +1,122 @@
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=HI,%20%There👋%20%I'm%20%Samuel%20%&fontAlignY=41&descAlignY=46&fontSize=40&fontAlign=49&fontColor=ffffff&descAlign=51&animation=fadeIn"
-    width="100%"
-  />
-</p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:1e3a8a,100:D8F733&text=Samuel%20Tesfachew&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20·%20UI%2FUX%20·%20WordPress&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="header"/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=D8F733&center=true&vCenter=true&multiline=true&width=900&height=90&lines=%3E+whoami;Samuel+%E2%80%94+builds+fast%2C+clean+web+apps;Designs+the+interface+before+writing+the+code;Addis+Ababa+%F0%9F%87%AA%F0%9F%87%B9+%C2%B7+open+to+collaboration" alt="typing animation"/>
+</a>
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+```js
+const samuel = {
+  role:      "Full Stack Developer",
+  also:      ["UI/UX Designer", "WordPress Dev"],
+  based:     "Addis Ababa, Ethiopia 🇪🇹",
+  school:    "ASTU · Computer Science & Engineering (5th yr)",
+  currently: "shipping web3 + data-driven apps",
+  coffee:    true,
+};
+```
+
+</td>
+<td width="45%" valign="top">
+
+**Things I care about**
+
+- 🎨 Design that works on a phone first
+- ⚡ Fast pages, clean code, real SEO
+- 🧠 Data and AI when it solves a real problem
+- 🔐 Security-minded: crypto & encryption projects
+- 🤝 Shipping for clients, not just for grades
+
+</td>
+</tr>
+</table>
 
 ---
 
-<h1 align="center"> 
-  <a href="https://github.com/Capechusami">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=35&pause=1000&color=D8F733&center=true&vCenter=true&width=1000&height=150&lines=Hi%2C+I'm+Samuel+;Full+Stack+Developer;WordPress+Designer+%26+Developer;UI%2FUX+Designer+" alt="Typing SVG" />
-  </a>
-</h1>
-
----
-
-## 👨‍💻 About Me
-
-Hi 👋, I'm Samuel Tesfachew, a passionate 5th-year Computer Science and Engineering student at Adama Science and Technology University (ASTU). I’m a Full-Stack Developer, WordPress Developer, and UI/UX Designer dedicated to crafting modern, user-focused digital experiences. My work involves building dynamic, responsive, and SEO-optimized websites using modern web frameworks and development tools. With a strong balance between design aesthetics and technical precision, I strive to deliver web solutions that are both visually appealing and functionally robust.
-
----
-
-<h3>🌐 Connect with me:</h3>
-
-<p align="left">
-  <a href="https://x.com/Capechu_7" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="30"/>
-  </a> &nbsp;&nbsp;
-
-  <a href="https://www.linkedin.com/in/samuel-tesfachew/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="30"/>
-  </a> &nbsp;&nbsp;
-
-  <a href="https://web.facebook.com/Capechu/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" width="30"/>
-  </a> &nbsp;&nbsp;
-
-  <a href="https://www.instagram.com/capechu_7/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="30"/>
-  </a>
-</p>
-
-
----
-<!-- Tech stack section -->
-<h2>💻 Skills & Technologies</h2>
-
-<h3>Programming Languages</h3>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=java" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=php" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=py" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=ts" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=js" width="40"/>
-</p>
-
-<h3>Frontend Development</h3>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=angular" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=bootstrap" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=css" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=html" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=react" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=tailwind" width="40"/>
-</p>
-
-<h3>Backend Development</h3>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=express" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nodejs" width="40"/>
-</p>
-
-<h3>AI / ML</h3>
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=pytorch" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=scikitlearn" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=tensorflow" width="40"/>
-</p>
-
-<h3>Database</h3>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postgres" width="40"/>
-</p>
-
-<h3>DevOps</h3>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=docker" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=kubernetes" width="40"/>
-</p>
-
-<h3>Software</h3>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/framer" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=illustrator" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=matlab" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=photoshop" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postman" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sketch/sketch-original.svg" width="40"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=xd" width="40"/>
-</p>
-
----
-# 📊 GitHub Analytics
+## 🛠 Stack
 
 <div align="center">
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Capechusami&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"/>
+**Frontend** &nbsp;·&nbsp; React, Next.js, Angular, Tailwind, Bootstrap, HTML/CSS/JS
 
-  <img height="170" src="https://streak-stats.demolab.com?user=Capechusami&theme=tokyonight&hide_border=true"/>
+**Backend** &nbsp;·&nbsp; Node.js, Express, PHP, Python
 
-  <div align="center">
- 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Capechusami&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+**Data & AI** &nbsp;·&nbsp; Python, NumPy, Matplotlib, scikit-learn, PyTorch, TensorFlow
+
+**Databases** &nbsp;·&nbsp; MongoDB, MySQL, PostgreSQL, SQL Server
+
+**Web3 & Tools** &nbsp;·&nbsp; Solidity, Docker, AWS, Kubernetes, Git, Figma, Postman
+
 </div>
-
-</div>
-
 
 ---
-<!-- Snake Game Repo View -->
+
+## 🚀 Selected Work
+
+| Project | What it is | Stack |
+|---|---|---|
+| [web3-crowdfunding-platform](https://github.com/Capechusami/web3-crowdfunding-platform) | Decentralized crowdfunding on-chain | Solidity · Web3 |
+| [LMS_DASHBOARD_UI_Next.js](https://github.com/Capechusami/LMS_DASHBOARD_UI_Next.js) | Learning-management admin dashboard | Next.js · Tailwind |
+| [online-self-learning-tutor](https://github.com/Capechusami/online-self-learning-tutor) | Self-paced tutoring web app | Web |
+| [Yencomad-Construction-plc-Website](https://github.com/Capechusami/Yencomad-Construction-plc-Website) | Corporate website for a construction firm | Web · SEO |
+| [My_Personal_Portfolio_Website](https://github.com/Capechusami/My_Personal_Portfolio_Website) | Personal portfolio | Web |
+| [Zindi_Financial_Inclusion](https://github.com/Capechusami/Zindi_Financial_Inclusion) | Machine-learning challenge entry | Python · ML |
+| [Superstore-Sales-Analysis](https://github.com/Capechusami/Superstore-Sales-Analysis) | Sales analytics and visual insights | Python · Pandas |
+| [Statistical-Analysis-and-Monte-Carlo-Modeling](https://github.com/Capechusami/Statistical-Analysis-and-Monte-Carlo-Modeling) | Simulation and probabilistic modeling | Python |
+| [Frontier-RSA-Encryption](https://github.com/Capechusami/Frontier-RSA-Encryption) | RSA encryption implementation | Python |
+| [Python-Cybersecurity-Lab-Simulator](https://github.com/Capechusami/Python-Cybersecurity-Lab-Simulator) | Interactive security lab simulator | Python |
+
+> Plus 40+ public repos: React mini-projects, Solidity bootcamp days, MATLAB signal-processing labs, and more. Browse them in the [repositories tab](https://github.com/Capechusami?tab=repositories).
+
+---
+
+## 📊 GitHub at a Glance
 
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+<img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Capechusami&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&custom_title=Samuel's%20GitHub%20Stats"/>
+&nbsp;
+<img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Capechusami&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img height="165" alt="Streak" src="https://streak-stats.demolab.com?user=Capechusami&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="95%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Capechusami&theme=tokyo-night&hide_border=true&area=true"/>
+
 </div>
 
 ---
 
-
-## 🔥 Contribution Activity
+## 📫 Let's Connect
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Capechusami&theme=tokyo-night&hide_border=true&area=true"/>
+[![Website](https://img.shields.io/badge/Website-capechu.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://capechu.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-samuel--tesfachew-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-tesfachew/)
+[![X](https://img.shields.io/badge/X-@Capechu__7-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Capechu_7)
+[![Instagram](https://img.shields.io/badge/Instagram-capechu__7-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/capechu_7/)
+[![Facebook](https://img.shields.io/badge/Facebook-Capechu-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/Capechu/)
 
 </div>
 
 ---
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Capechusami&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<div align="center">
 
----
-[![](https://visitcount.itsvg.in/api?id=Capechusami&icon=0&color=0)](https://visitcount.itsvg.in)
+⭐ Thanks for stopping by. If you enjoy something here, a star on the repo means a lot.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="https://komarev.com/ghpvc/?username=Capechusami&label=Profile%20views&color=D8F733&style=flat-square" alt="profile views"/>
+
+</div>
