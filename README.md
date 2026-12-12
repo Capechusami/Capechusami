@@ -16,8 +16,6 @@
   <a href="https://github.com/Capechusami/web3-crowdfunding-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web3-dark.svg"><img src="assets/card-web3-light.svg" alt="Web3 Crowdfunding: crowdfunding where pledges and payouts live on-chain. View the code." width="49%"></picture></a>
 </p>
 
-<p align="center"><sub>Private repos open their live site; the rest open the code. More growing in the <a href="https://github.com/Capechusami?tab=repositories">repositories tab</a>, and the full portfolio lives at <a href="https://capechu.vercel.app/">capechu.vercel.app</a>.</sub></p>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-garden-dark.svg"><img src="assets/heading-garden-light.svg" alt="02 the garden, live: every public repo as a plant, regrown each Monday" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/garden-dark.svg"><img src="assets/garden-light.svg" alt="My most recently pushed public repos drawn as a row of flowers: taller for bigger repos, colored by language" width="100%"></picture>
