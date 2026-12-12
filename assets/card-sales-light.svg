@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 150" width="100%" role="img" aria-label="Superstore-Sales-Analysis">
+<rect x="1" y="1" width="558" height="148" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="0" y="22" width="6" height="106" rx="3" fill="#ef4444"/>
+<text x="28" y="44" font-family="Consolas, Menlo, monospace" font-size="19" font-weight="700" fill="#1f2328">Superstore-Sales-Analysis</text>
+<text x="28" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#57606a">Sales analytics and visual insights</text>
+<rect x="28" y="108" width="66" height="28" rx="14" fill="#ddf4ff"/><text x="61.0" y="127" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0969da">Python</text><rect x="104" y="108" width="66" height="28" rx="14" fill="#ddf4ff"/><text x="137.0" y="127" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0969da">Pandas</text>
+</svg>
