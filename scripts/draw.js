@@ -527,7 +527,6 @@ const PROJECTS = [
   { key: "abyssinia", doodle: "ticket", private: true, title: "Abyssinia Events", desc: "Event staffing platform: ushers, assignments, attendance and payroll.", tags: ["Next.js", "NestJS"] },
   { key: "yencomad", doodle: "building", private: true, title: "Yencomad Construction", desc: "Company website, admin dashboard and API for a construction firm.", tags: ["Next.js", "NestJS"] },
   { key: "web3", doodle: "chain", title: "Web3 Crowdfunding", desc: "Crowdfunding where pledges and payouts live on-chain.", tags: ["Solidity", "Web3"] },
-  { key: "rsa", doodle: "lock", title: "RSA Encryption", desc: "RSA key generation, encryption and decryption from scratch.", tags: ["Python", "Crypto"] },
 ];
 
 (async () => {
