@@ -1,0 +1,184 @@
+[
+ {
+  "name": "My_Personal_Portfolio_Website",
+  "language": "JavaScript",
+  "size": 900,
+  "stargazers_count": 1,
+  "pushed_at": "2026-05-22T06:44:43Z"
+ },
+ {
+  "name": "web3-crowdfunding-platform",
+  "language": "Solidity",
+  "size": 600,
+  "stargazers_count": 1,
+  "pushed_at": "2026-05-22T06:38:49Z"
+ },
+ {
+  "name": "Zindi_Financial_Inclusion",
+  "language": "Jupyter Notebook",
+  "size": 700,
+  "stargazers_count": 1,
+  "pushed_at": "2026-05-06T10:29:59Z"
+ },
+ {
+  "name": "online-self-learning-tutor",
+  "language": "JavaScript",
+  "size": 500,
+  "stargazers_count": 1,
+  "pushed_at": "2026-04-25T20:48:23Z"
+ },
+ {
+  "name": "LMS_DASHBOARD_UI_Next.js",
+  "language": "TypeScript",
+  "size": 795,
+  "stargazers_count": 1,
+  "pushed_at": "2026-04-22T18:44:44Z"
+ },
+ {
+  "name": "Superstore-Sales-Analysis",
+  "language": "Jupyter Notebook",
+  "size": 600,
+  "stargazers_count": 1,
+  "pushed_at": "2026-04-19T16:41:14Z"
+ },
+ {
+  "name": "Titanic-and-Student-Performance-Analysis",
+  "language": "Jupyter Notebook",
+  "size": 500,
+  "stargazers_count": 0,
+  "pushed_at": "2026-04-17T10:01:38Z"
+ },
+ {
+  "name": "E-Commerce-Online-Retail-Analysis",
+  "language": "Jupyter Notebook",
+  "size": 468,
+  "stargazers_count": 1,
+  "pushed_at": "2026-04-13T09:02:03Z"
+ },
+ {
+  "name": "Statistical-Analysis-and-Monte-Carlo-Modeling",
+  "language": "Jupyter Notebook",
+  "size": 400,
+  "stargazers_count": 0,
+  "pushed_at": "2026-04-09T11:47:29Z"
+ },
+ {
+  "name": "Python-Core-Programming-Mini-Mrojects",
+  "language": "Python",
+  "size": 120,
+  "stargazers_count": 0,
+  "pushed_at": "2026-04-05T18:25:28Z"
+ },
+ {
+  "name": "solidity-bootcamp-day4",
+  "language": "Solidity",
+  "size": 60,
+  "stargazers_count": 0,
+  "pushed_at": "2026-04-03T13:05:45Z"
+ },
+ {
+  "name": "solidity-bootcamp-day3",
+  "language": "Solidity",
+  "size": 60,
+  "stargazers_count": 0,
+  "pushed_at": "2026-04-02T18:15:03Z"
+ },
+ {
+  "name": "solidity-bootcamp-day2",
+  "language": "Solidity",
+  "size": 60,
+  "stargazers_count": 0,
+  "pushed_at": "2026-04-01T18:30:42Z"
+ },
+ {
+  "name": "solidity-bootcamp-day1",
+  "language": "Solidity",
+  "size": 60,
+  "stargazers_count": 0,
+  "pushed_at": "2026-03-31T13:09:07Z"
+ },
+ {
+  "name": "FUTURE_UX_01",
+  "language": null,
+  "size": 1339,
+  "stargazers_count": 2,
+  "pushed_at": "2026-03-20T06:03:55Z"
+ },
+ {
+  "name": "FUTURE_UX_03",
+  "language": null,
+  "size": 310,
+  "stargazers_count": 2,
+  "pushed_at": "2026-03-19T18:49:17Z"
+ },
+ {
+  "name": "FUTURE_UX_02",
+  "language": null,
+  "size": 3760,
+  "stargazers_count": 2,
+  "pushed_at": "2026-03-10T09:50:10Z"
+ },
+ {
+  "name": "Paradise-Nursery-CRA-",
+  "language": "JavaScript",
+  "size": 300,
+  "stargazers_count": 0,
+  "pushed_at": "2026-03-02T16:45:30Z"
+ },
+ {
+  "name": "Event_Planner_Landing_Page",
+  "language": "TypeScript",
+  "size": 38,
+  "stargazers_count": 3,
+  "pushed_at": "2026-02-18T18:05:00Z"
+ },
+ {
+  "name": "Cra_Content_Rating_app",
+  "language": "TypeScript",
+  "size": 17,
+  "stargazers_count": 2,
+  "pushed_at": "2026-02-17T15:26:00Z"
+ },
+ {
+  "name": "Cra_Simple_Interest_Calculator",
+  "language": "HTML",
+  "size": 15,
+  "stargazers_count": 1,
+  "pushed_at": "2026-02-11T20:36:01Z"
+ },
+ {
+  "name": "Cra_Final",
+  "language": "HTML",
+  "size": 1355,
+  "stargazers_count": 1,
+  "pushed_at": "2026-02-09T18:34:46Z"
+ },
+ {
+  "name": "Cra_Unit_Converter",
+  "language": "CSS",
+  "size": 29,
+  "stargazers_count": 2,
+  "pushed_at": "2026-02-07T20:36:10Z"
+ },
+ {
+  "name": "Cra_To_Do_List_App",
+  "language": "JavaScript",
+  "size": 54,
+  "stargazers_count": 1,
+  "pushed_at": "2026-02-05T12:45:33Z"
+ },
+ {
+  "name": "Frontier-RSA-Encryption",
+  "language": "Python",
+  "size": 18,
+  "stargazers_count": 1,
+  "pushed_at": "2026-01-31T20:09:58Z"
+ },
+ {
+  "name": "Frontier-Crypto-Hash",
+  "language": "Python",
+  "size": 56,
+  "stargazers_count": 0,
+  "pushed_at": "2026-01-23T09:14:51Z"
+ }
+]
