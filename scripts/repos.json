@@ -1,30 +1,30 @@
 [
  {
   "name": "My_Personal_Portfolio_Website",
-  "language": "JavaScript",
-  "size": 900,
+  "language": "TypeScript",
+  "size": 6860,
   "stargazers_count": 1,
   "pushed_at": "2026-05-22T06:44:43Z"
  },
  {
   "name": "web3-crowdfunding-platform",
-  "language": "Solidity",
-  "size": 600,
-  "stargazers_count": 1,
+  "language": "JavaScript",
+  "size": 286,
+  "stargazers_count": 2,
   "pushed_at": "2026-05-22T06:38:49Z"
  },
  {
   "name": "Zindi_Financial_Inclusion",
   "language": "Jupyter Notebook",
-  "size": 700,
+  "size": 339,
   "stargazers_count": 1,
   "pushed_at": "2026-05-06T10:29:59Z"
  },
  {
   "name": "online-self-learning-tutor",
-  "language": "JavaScript",
-  "size": 500,
-  "stargazers_count": 1,
+  "language": "TypeScript",
+  "size": 139,
+  "stargazers_count": 0,
   "pushed_at": "2026-04-25T20:48:23Z"
  },
  {
@@ -37,15 +37,15 @@
  {
   "name": "Superstore-Sales-Analysis",
   "language": "Jupyter Notebook",
-  "size": 600,
+  "size": 1010,
   "stargazers_count": 1,
   "pushed_at": "2026-04-19T16:41:14Z"
  },
  {
   "name": "Titanic-and-Student-Performance-Analysis",
   "language": "Jupyter Notebook",
-  "size": 500,
-  "stargazers_count": 0,
+  "size": 82,
+  "stargazers_count": 1,
   "pushed_at": "2026-04-17T10:01:38Z"
  },
  {
@@ -57,44 +57,44 @@
  },
  {
   "name": "Statistical-Analysis-and-Monte-Carlo-Modeling",
-  "language": "Jupyter Notebook",
-  "size": 400,
-  "stargazers_count": 0,
+  "language": "Python",
+  "size": 19,
+  "stargazers_count": 1,
   "pushed_at": "2026-04-09T11:47:29Z"
  },
  {
   "name": "Python-Core-Programming-Mini-Mrojects",
   "language": "Python",
-  "size": 120,
-  "stargazers_count": 0,
+  "size": 8,
+  "stargazers_count": 1,
   "pushed_at": "2026-04-05T18:25:28Z"
  },
  {
   "name": "solidity-bootcamp-day4",
   "language": "Solidity",
-  "size": 60,
-  "stargazers_count": 0,
+  "size": 4,
+  "stargazers_count": 1,
   "pushed_at": "2026-04-03T13:05:45Z"
  },
  {
   "name": "solidity-bootcamp-day3",
   "language": "Solidity",
-  "size": 60,
+  "size": 4,
   "stargazers_count": 0,
   "pushed_at": "2026-04-02T18:15:03Z"
  },
  {
   "name": "solidity-bootcamp-day2",
   "language": "Solidity",
-  "size": 60,
-  "stargazers_count": 0,
+  "size": 5,
+  "stargazers_count": 2,
   "pushed_at": "2026-04-01T18:30:42Z"
  },
  {
   "name": "solidity-bootcamp-day1",
   "language": "Solidity",
-  "size": 60,
-  "stargazers_count": 0,
+  "size": 5,
+  "stargazers_count": 2,
   "pushed_at": "2026-03-31T13:09:07Z"
  },
  {
@@ -120,9 +120,9 @@
  },
  {
   "name": "Paradise-Nursery-CRA-",
-  "language": "JavaScript",
-  "size": 300,
-  "stargazers_count": 0,
+  "language": "TypeScript",
+  "size": 55,
+  "stargazers_count": 2,
   "pushed_at": "2026-03-02T16:45:30Z"
  },
  {
@@ -180,5 +180,96 @@
   "size": 56,
   "stargazers_count": 0,
   "pushed_at": "2026-01-23T09:14:51Z"
+ },
+ {
+  "name": "React-Demo-Movie-Site",
+  "language": "JavaScript",
+  "size": 56,
+  "stargazers_count": 0,
+  "pushed_at": "2026-01-16T18:26:43Z"
+ },
+ {
+  "name": "Database-Filtering-Audio-Video-MATLAB",
+  "language": "MATLAB",
+  "size": 10122,
+  "stargazers_count": 0,
+  "pushed_at": "2026-01-11T05:07:50Z"
+ },
+ {
+  "name": "Speech-Coder-Decoder",
+  "language": "MATLAB",
+  "size": 826,
+  "stargazers_count": 1,
+  "pushed_at": "2026-01-08T18:29:03Z"
+ },
+ {
+  "name": "CSEC-Bootcamp-Movie-Site",
+  "language": "CSS",
+  "size": 34641,
+  "stargazers_count": 0,
+  "pushed_at": "2026-01-08T18:28:17Z"
+ },
+ {
+  "name": "ir_search_engine",
+  "language": "Python",
+  "size": 12448,
+  "stargazers_count": 1,
+  "pushed_at": "2026-01-07T12:34:34Z"
+ },
+ {
+  "name": "Simulation-of-Random-Process-Using-Python",
+  "language": "Python",
+  "size": 4,
+  "stargazers_count": 2,
+  "pushed_at": "2026-01-05T18:01:46Z"
+ },
+ {
+  "name": "MIDI-Audio-Video-Coding-MATLAB",
+  "language": "MATLAB",
+  "size": 606,
+  "stargazers_count": 0,
+  "pushed_at": "2026-01-02T13:52:06Z"
+ },
+ {
+  "name": "Python-Cybersecurity-Lab-Simulator",
+  "language": "Python",
+  "size": 20,
+  "stargazers_count": 0,
+  "pushed_at": "2025-12-30T05:39:57Z"
+ },
+ {
+  "name": "My-Portfolio-Website",
+  "language": null,
+  "size": 1,
+  "stargazers_count": 0,
+  "pushed_at": "2025-10-21T06:47:13Z"
+ },
+ {
+  "name": "Yencomad-Construction-plc-Website",
+  "language": null,
+  "size": 1,
+  "stargazers_count": 0,
+  "pushed_at": "2025-10-21T06:27:57Z"
+ },
+ {
+  "name": "logisim-cpu-design",
+  "language": null,
+  "size": 52,
+  "stargazers_count": 1,
+  "pushed_at": "2025-05-08T13:02:12Z"
+ },
+ {
+  "name": "OpenGL-Graph",
+  "language": null,
+  "size": 1,
+  "stargazers_count": 0,
+  "pushed_at": "2025-03-06T18:01:39Z"
+ },
+ {
+  "name": "OpenGl-Chessboard",
+  "language": null,
+  "size": 0,
+  "stargazers_count": 1,
+  "pushed_at": "2025-03-03T16:05:49Z"
  }
 ]
